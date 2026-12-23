@@ -127,7 +127,7 @@
     "jest": "^30.4.2",
     "jest-joi": "^1.1.17",
     "lint-staged": "^17.0.4",
-    "npm-check-updates": "^22.1.1",
+    "npm-check-updates": "^23.1.0",
     "prettier": "^3.8.3",
     "prettier-plugin-packagejson": "^3.0.2",
     "remark-cli": "^12.0.1",
